@@ -69,10 +69,5 @@ NestJS REST API for books and infinitely nested categories. Built to demonstrate
 
 ---
 
-## Stats
-
-![Ibrahim's GitHub stats](https://github-readme-stats.vercel.app/api?username=IbrahimQumseya&show_icons=true&theme=default&hide_border=true)
-
----
 
 *Best Angular work is under NDA. Happy to walk through architecture, component patterns, and system design in interviews.*
