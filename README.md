@@ -17,11 +17,15 @@ Building production Angular applications for **banking & healthcare** — TypeSc
 ## Featured work
 
 ### 🏥 Doctor Management System (U-Doctor) — Angular clinic platform
-Full-stack clinic management: appointment calendar, multi-role dashboards (Admin · Clinic · Doctor · Patient), revenue tracking, and Docker-deployed NestJS API.
+Full-stack clinic management: appointment calendar, multi-role dashboards (Admin · Clinic · Doctor), revenue tracking, and Docker-deployed NestJS API.
 
 **Stack:** Angular 20 · Material · NgRx Signals · angular-calendar · NestJS · PostgreSQL · Docker · Capacitor  
 🔒 Private repos — [FE](https://github.com/IbrahimQumseya/doctor-management-system-fe) · [BE](https://github.com/IbrahimQumseya/doctor-management-system-be)  
 📄 [Case study](https://github.com/IbrahimQumseya/portfolio-case-studies/blob/main/doctor-management-system/CASE-STUDY.md)
+
+| Clinic calendar | Doctor calendar | Revenue tracker |
+|---|---|---|
+| ![Clinic week](https://raw.githubusercontent.com/IbrahimQumseya/portfolio-case-studies/main/doctor-management-system/docs/screenshots/03-clinic-week-appointments.png) | ![Doctor week](https://raw.githubusercontent.com/IbrahimQumseya/portfolio-case-studies/main/doctor-management-system/docs/screenshots/06-doctor-week-appointments.png) | ![Revenue](https://raw.githubusercontent.com/IbrahimQumseya/portfolio-case-studies/main/doctor-management-system/docs/screenshots/07-revenue-tracker.png) |
 
 ---
 
@@ -38,6 +42,10 @@ Cross-platform clinic management for small practices: appointments, patients, bi
 **Stack:** React Native · Expo · Supabase · Nx · TypeScript · Edge Functions  
 🔒 Private repo — architecture walkthrough & demo available on request  
 📄 [Case study](https://github.com/IbrahimQumseya/portfolio-case-studies/blob/main/clinic-mvp/CASE-STUDY.md)
+
+| Login | Doctor dashboard | Patient + AI |
+|---|---|---|
+| ![Clinic login](https://raw.githubusercontent.com/IbrahimQumseya/portfolio-case-studies/main/clinic-mvp/docs/screenshots/login.png) | ![Dashboard](https://raw.githubusercontent.com/IbrahimQumseya/portfolio-case-studies/main/clinic-mvp/docs/screenshots/dashboard.png) | ![Patient AI](https://raw.githubusercontent.com/IbrahimQumseya/portfolio-case-studies/main/clinic-mvp/docs/screenshots/patient-ai.png) |
 
 ---
 
