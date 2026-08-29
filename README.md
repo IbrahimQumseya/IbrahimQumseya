@@ -17,6 +17,9 @@ Building production Angular applications for **banking & healthcare** — TypeSc
 ## Featured work
 
 ### 🏥 Doctor Management System (U-Doctor) — Angular clinic platform
+
+![U-Doctor banner](https://raw.githubusercontent.com/IbrahimQumseya/portfolio-case-studies/main/doctor-management-system/docs/u-doctor-banner-1200x627.png)
+
 Full-stack clinic management: appointment calendar, multi-role dashboards (Admin · Clinic · Doctor), revenue tracking, and Docker-deployed NestJS API.
 
 **Stack:** Angular 20 · Material · NgRx Signals · angular-calendar · NestJS · PostgreSQL · Docker · Capacitor  
